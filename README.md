@@ -61,16 +61,16 @@ The number of a class is also the number at the start of the file names, so ever
 |:---:|---|---|
 | **01** | [Real Numbers and Boundedness](<lectures/01-real-numbers-and-boundedness.pdf>) | – |
 | **02** | [Inequalities, Functions and Polynomials](<lectures/02-inequalities-functions-and-polynomials.pdf>) | – |
-| **03** | [Convergent Sequences](<lectures/03-convergent-sequences.pdf>) | [Supremum infimum and limits by definition notes](<practices/03-supremum-infimum-and-limits-by-definition-notes.pdf>) |
-| **04** | [Operations with Limits](<lectures/04-operations-with-limits.pdf>) | [Limit by definition evaluating limits notes](<practices/04-limit-by-definition-evaluating-limits-notes.pdf>)<br>[Limit by definition roots e type and recursive notes](<practices/04-limit-by-definition-roots-e-type-and-recursive-notes.pdf>) |
-| **05** | [Monotone Sequences and Infinite Limits](<lectures/05-monotone-sequences-and-infinite-limits.pdf>) | [Monotone recursive sequences and infinite limits notes](<practices/05-monotone-recursive-sequences-and-infinite-limits-notes.pdf>) |
+| **03** | [Convergent Sequences](<lectures/03-convergent-sequences.pdf>) | [Supremum, Infimum and Limits by Definition (notes)](<practices/03-supremum-infimum-and-limits-by-definition-notes.pdf>) |
+| **04** | [Operations with Limits](<lectures/04-operations-with-limits.pdf>) | [Evaluating Limits: Fractions, Roots and Geometric Sequences (notes)](<practices/04-limit-by-definition-evaluating-limits-notes.pdf>)<br>[Limits by Definition: Roots, e and Recursive Sequences (notes)](<practices/04-limit-by-definition-roots-e-type-and-recursive-notes.pdf>) |
+| **05** | [Monotone Sequences and Infinite Limits](<lectures/05-monotone-sequences-and-infinite-limits.pdf>) | [Monotone Recursive Sequences and Infinite Limits (notes)](<practices/05-monotone-recursive-sequences-and-infinite-limits-notes.pdf>) |
 | **06** | [Numerical Series](<lectures/06-numerical-series.pdf>) | – |
-| **07** | [Convergence Tests and Products of Series](<lectures/07-convergence-tests-and-products-of-series.pdf>) | [Infinite series notes](<practices/07-infinite-series-notes.pdf>) |
-| **08** | [Power Series and Analytical Functions](<lectures/08-power-series-and-analytical-functions.pdf>) | [Convergence tests notes](<practices/08-convergence-tests-notes.pdf>) |
-| **09** | [Exponential, Trigonometric and Hyperbolic Functions](<lectures/09-exponential-trigonometric-and-hyperbolic-functions.pdf>) | [Leibniz and power series notes with board photos](<practices/09-leibniz-and-power-series-notes-with-board-photos.pdf>) |
-| **10** | [Limits of Functions](<lectures/10-limits-of-functions.pdf>) | [Limits of functions notes](<practices/10-limits-of-functions-notes.pdf>) |
-| **11** | [One-sided Limits and Monotone Functions](<lectures/11-one-sided-limits-and-monotone-functions.pdf>) | [Trigonometric and exponential limits notes](<practices/11-trigonometric-and-exponential-limits-notes.pdf>) |
-| **12** | [Limits of Rational Functions](<lectures/12-limits-of-rational-functions.pdf>) | [Limits of functions roots and rational notes](<practices/12-limits-of-functions-roots-and-rational-notes.pdf>) |
+| **07** | [Convergence Tests and Products of Series](<lectures/07-convergence-tests-and-products-of-series.pdf>) | [Infinite Series: Sums and the Comparison Test (notes)](<practices/07-infinite-series-notes.pdf>) |
+| **08** | [Power Series and Analytical Functions](<lectures/08-power-series-and-analytical-functions.pdf>) | [Convergence Tests: Comparison, Ratio and Root Test (notes)](<practices/08-convergence-tests-notes.pdf>) |
+| **09** | [Exponential, Trigonometric and Hyperbolic Functions](<lectures/09-exponential-trigonometric-and-hyperbolic-functions.pdf>) | [Leibniz Series and Power Series (notes with board photos)](<practices/09-leibniz-and-power-series-notes-with-board-photos.pdf>) |
+| **10** | [Limits of Functions](<lectures/10-limits-of-functions.pdf>) | [Limits of Functions by Definition (notes)](<practices/10-limits-of-functions-notes.pdf>) |
+| **11** | [One-sided Limits and Monotone Functions](<lectures/11-one-sided-limits-and-monotone-functions.pdf>) | [Trigonometric and Exponential Limits (notes)](<practices/11-trigonometric-and-exponential-limits-notes.pdf>) |
+| **12** | [Limits of Rational Functions](<lectures/12-limits-of-rational-functions.pdf>) | [Limits of Functions: Roots and Rational Functions (notes)](<practices/12-limits-of-functions-roots-and-rational-notes.pdf>) |
 | **13** | [Limits of Analytical Functions](<lectures/13-limits-of-analytical-functions.pdf>) | – |
 
 ---

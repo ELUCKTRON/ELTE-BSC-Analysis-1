@@ -31,8 +31,8 @@ At the border anything can happen. All three of these have $R=1$:
 | Series | At $x=1$ | At $x=-1$ |
 |---|---|---|
 | $\sum x^n$ | divergent | divergent |
-| $\sum\frac{x^n}n$ | divergent | conditionally convergent |
-| $\sum\frac{x^n}{n^2}$ | absolutely convergent | absolutely convergent |
+| $\sum x^n/n$ | divergent | conditionally convergent |
+| $\sum x^n/n^2$ | absolutely convergent | absolutely convergent |
 
 **Method:**
 
